@@ -1,67 +1,50 @@
-## Hi there 👋
-
-<!--
 # 🤖 Taisir Badr Al-Aidroos | AI Developer
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
+  <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" width="500"/>
 </p>
 
-<h3 align="center">🚀 Passionate AI Developer | Machine Learning | Computer Vision</h3>
+<h2 align="center">🚀 Artificial Intelligence | Machine Learning | Computer Vision</h2>
 
 ---
 
 ## 👨‍💻 About Me
 
-AI student focused on building intelligent systems using real-world data.
-I specialize in Machine Learning, Deep Learning, and Computer Vision.
+I'm an AI student passionate about building intelligent systems that solve real-world problems using Machine Learning and Computer Vision.
 
 ---
 
 ## 🧠 Skills
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
+* Python 🐍
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* OpenCV
+* TensorFlow / PyTorch
 
 ---
 
-## 🚀 Featured Projects
-
-### 🔹 Smart Medical Assistant
-
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="300"/>
-</p>
-AI system for detecting veins using image processing.
-
----
+## 🚀 AI Projects
 
 ### 🔹 Face Detection System
 
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="300"/>
-</p>
-Real-time face detection using OpenCV.
+AI model that detects human faces in real-time using OpenCV.
 
----
+### 🔹 Smart Medical Assistant
+
+AI system for detecting veins using image processing.
 
 ### 🔹 AI Chatbot
 
-<p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="300"/>
-</p>
-Conversational AI using NLP.
+Conversational AI using Natural Language Processing (NLP).
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical"/>
 </p>
 
 ---
@@ -69,16 +52,16 @@ Conversational AI using NLP.
 ## 🔥 Top Languages
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical"/>
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## 🧠 AI Focus
 
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" />
-</p>
+* Computer Vision 👁️
+* Deep Learning 🧠
+* AI in Healthcare 🏥
 
 ---
 
@@ -89,8 +72,6 @@ Conversational AI using NLP.
 
 ---
 
-## ⚡ Fun Fact
+## ⚡ Quote
 
-I build AI systems that solve real problems 🤖🔥
-
--->
+"Artificial Intelligence is the future, and I am building it." 🚀
